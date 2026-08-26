@@ -1,0 +1,210 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\David\\Desktop\\programing stuff\\cSharp\\oscilloscope\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|c:\\users\\david\\desktop\\programing stuff\\csharp\\oscilloscope\\viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|solutionrelative:viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|c:\\users\\david\\desktop\\programing stuff\\csharp\\oscilloscope\\simusampler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|solutionrelative:simusampler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|c:\\users\\david\\desktop\\programing stuff\\csharp\\oscilloscope\\isamplerinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|solutionrelative:isamplerinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|c:\\users\\david\\desktop\\programing stuff\\csharp\\oscilloscope\\buttonhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|solutionrelative:buttonhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|c:\\users\\david\\desktop\\programing stuff\\csharp\\oscilloscope\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|c:\\users\\david\\desktop\\programing stuff\\csharp\\oscilloscope\\signalparameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|solutionrelative:signalparameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|c:\\users\\david\\desktop\\programing stuff\\csharp\\oscilloscope\\signalparameters.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|solutionrelative:signalparameters.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|c:\\users\\david\\desktop\\programing stuff\\csharp\\oscilloscope\\signalparameters.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|solutionrelative:signalparameters.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|c:\\users\\david\\desktop\\programing stuff\\csharp\\oscilloscope\\enumbindingsource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|solutionrelative:enumbindingsource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|c:\\users\\david\\desktop\\programing stuff\\csharp\\oscilloscope\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|solutionrelative:assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|c:\\users\\david\\desktop\\programing stuff\\csharp\\oscilloscope\\plottingusrcontr.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|solutionrelative:plottingusrcontr.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|c:\\users\\david\\desktop\\programing stuff\\csharp\\oscilloscope\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABC4B778-E2FE-A242-D6F1-1196D507E090}|oscilloscope.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "buttonHelper.cs",
+              "DocumentMoniker": "C:\\Users\\David\\Desktop\\programing stuff\\cSharp\\oscilloscope\\buttonHelper.cs",
+              "RelativeDocumentMoniker": "buttonHelper.cs",
+              "ToolTip": "C:\\Users\\David\\Desktop\\programing stuff\\cSharp\\oscilloscope\\buttonHelper.cs",
+              "RelativeToolTip": "buttonHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T11:03:04.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\David\\Desktop\\programing stuff\\cSharp\\oscilloscope\\ViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModel.cs",
+              "ToolTip": "C:\\Users\\David\\Desktop\\programing stuff\\cSharp\\oscilloscope\\ViewModel.cs",
+              "RelativeToolTip": "ViewModel.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAA6wHYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T08:20:15.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SimuSampler.cs",
+              "DocumentMoniker": "C:\\Users\\David\\Desktop\\programing stuff\\cSharp\\oscilloscope\\SimuSampler.cs",
+              "RelativeDocumentMoniker": "SimuSampler.cs",
+              "ToolTip": "C:\\Users\\David\\Desktop\\programing stuff\\cSharp\\oscilloscope\\SimuSampler.cs",
+              "RelativeToolTip": "SimuSampler.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAiwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T08:30:36.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ISamplerInterface.cs",
+              "DocumentMoniker": "C:\\Users\\David\\Desktop\\programing stuff\\cSharp\\oscilloscope\\ISamplerInterface.cs",
+              "RelativeDocumentMoniker": "ISamplerInterface.cs",
+              "ToolTip": "C:\\Users\\David\\Desktop\\programing stuff\\cSharp\\oscilloscope\\ISamplerInterface.cs",
+              "RelativeToolTip": "ISamplerInterface.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T07:21:09.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SignalParameters.cs",
+              "DocumentMoniker": "C:\\Users\\David\\Desktop\\programing stuff\\cSharp\\oscilloscope\\SignalParameters.cs",
+              "RelativeDocumentMoniker": "SignalParameters.cs",
+              "ToolTip": "C:\\Users\\David\\Desktop\\programing stuff\\cSharp\\oscilloscope\\SignalParameters.cs",
+              "RelativeToolTip": "SignalParameters.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T20:21:06.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\David\\Desktop\\programing stuff\\cSharp\\oscilloscope\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\David\\Desktop\\programing stuff\\cSharp\\oscilloscope\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-12T07:09:39.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SignalParameters.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\David\\Desktop\\programing stuff\\cSharp\\oscilloscope\\SignalParameters.xaml.cs",
+              "RelativeDocumentMoniker": "SignalParameters.xaml.cs",
+              "ToolTip": "C:\\Users\\David\\Desktop\\programing stuff\\cSharp\\oscilloscope\\SignalParameters.xaml.cs",
+              "RelativeToolTip": "SignalParameters.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T11:08:24.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SignalParameters.xaml",
+              "DocumentMoniker": "C:\\Users\\David\\Desktop\\programing stuff\\cSharp\\oscilloscope\\SignalParameters.xaml",
+              "RelativeDocumentMoniker": "SignalParameters.xaml",
+              "ToolTip": "C:\\Users\\David\\Desktop\\programing stuff\\cSharp\\oscilloscope\\SignalParameters.xaml",
+              "RelativeToolTip": "SignalParameters.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-25T20:23:58.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "enumBindingSource.cs",
+              "DocumentMoniker": "C:\\Users\\David\\Desktop\\programing stuff\\cSharp\\oscilloscope\\enumBindingSource.cs",
+              "RelativeDocumentMoniker": "enumBindingSource.cs",
+              "ToolTip": "C:\\Users\\David\\Desktop\\programing stuff\\cSharp\\oscilloscope\\enumBindingSource.cs",
+              "RelativeToolTip": "enumBindingSource.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T11:03:19.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\David\\Desktop\\programing stuff\\cSharp\\oscilloscope\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\David\\Desktop\\programing stuff\\cSharp\\oscilloscope\\AssemblyInfo.cs",
+              "RelativeToolTip": "AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T11:03:02.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "plottingUsrContr.xaml",
+              "DocumentMoniker": "C:\\Users\\David\\Desktop\\programing stuff\\cSharp\\oscilloscope\\plottingUsrContr.xaml",
+              "RelativeDocumentMoniker": "plottingUsrContr.xaml",
+              "ToolTip": "C:\\Users\\David\\Desktop\\programing stuff\\cSharp\\oscilloscope\\plottingUsrContr.xaml",
+              "RelativeToolTip": "plottingUsrContr.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-12T07:38:01.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\David\\Desktop\\programing stuff\\cSharp\\oscilloscope\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\David\\Desktop\\programing stuff\\cSharp\\oscilloscope\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAIBJwBQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T07:09:38.525Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
